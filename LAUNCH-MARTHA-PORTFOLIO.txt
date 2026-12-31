@@ -1,0 +1,18 @@
+MARTHA GANESH — PORTFOLIO LAUNCH
+
+1. Extract this ZIP.
+2. Open index.html in Chrome to preview the portfolio.
+3. To publish the update, open your GitHub repository:
+   https://github.com/marthaganesh354-netizen/marthaganesh354-netizen.github.io
+4. Upload the CONTENTS of this extracted folder (not the ZIP file).
+   Keep index.html, app.js, styles.css, portfolio.config.js and the assets folder
+   at the repository root.
+5. Commit the changes to the main branch.
+6. Wait for GitHub Pages to finish deploying, then visit:
+   https://marthaganesh354-netizen.github.io/
+
+The portrait is stored at assets/martha-ganesh-cutout.png and is already
+referenced by portfolio.config.js. The resume file is kept in assets.
+
+Before publishing, review your public contact details in portfolio.config.js.
+Do not add passwords, API keys or private records to the repository.
