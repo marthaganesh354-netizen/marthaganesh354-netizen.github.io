@@ -8,7 +8,7 @@ window.PORTFOLIO = {
   email: 'marthaganesh354@gmail.com',
   phone: '+91 9014795729',
   accent: '#e7a34b',
-  portrait: 'assets/martha-ganesh-cutout.png',
+  portrait: 'martha-ganesh-cutout.png',
   alternatePortrait: '',
   links: {
     whatsapp: '',
